@@ -1,0 +1,76 @@
+---
+title: Situational Awareness LP Letter 5
+category: article
+creator: Leopold
+date: 2026-12-02
+draft: false
+---
+I) The Gap: The Markets vs the Labs
+
+Ia. The foothills of RSI
+
+* AI progress is now running at 1.5 - 2x it's old pace and we'll see three years of progress in 2027 (on a 2023-26 scale), confidence interval: 1.8 - 6 years
+
+Prev predictions: 
+
+* End of scaling: since 2023 top reserachers argued that we would run into a *data wall* (we had alr trained on the entire internet, thus AI was nearing the end of scaling laws); this ended up not being the case bc (1) many apparent "plateaus" in pre-training stem from experimental design errors or training bugs; and (2) labs shifted scaling to post-training (RL, distillation) and inference time compute (letting models think or search longer before answering); (3) filtering for higher wuality data and generation of synthetic data.
+
+  * RL enables models to effectively use test-time compute overhang (without it, the models just went in loops / hallucinated)
+* AI capex is now on the scale of the US defense budget (approx. $1T), and Taiwan’s GDP is growing >10%/year from scaling chip production.
+
+Trends
+
+* Internal use of models (in labs): avg researcher uses > $1M in tokens / month now; 2x every month (2^9 = 512, over the past 9 months more than 250x).
+* In Sep 15% of total compute was dedicated to internal servings of Claude models.
+* Code shipped by lab researchers: flat for years, to 8x in the early summer to >45x now
+* 6 agents hours / employer hour, 19 agent hours / research hour
+* RSI is acclerating algorithmic progress today, while frontier lab compute still grows around 3x (limited by chip desing, and building of power plants and data centers); pysical RSI removes that limit
+
+
+
+New predictions:
+
+* Claude will have fully automated half of R&D work by June 2027, and 95% of it by November 2027.
+* In a year, we should expect models to be as good at ML research as they are at math today, though experimental compute will still bind.
+* 2028+ models will start contributing to physical RSI: an acceleration in compute scaling (first signs: OAI designing it's first chip in record time, semiconductor manufacturing, datacenter design)
+
+
+
+Concerning
+
+* Anthropic originally committed to halting AI scaling if its models were able to compress two years of historical AI research progress (from 2018–2024) into a single year, but it got rid of this rule in early 2026.
+* The gap btw internally used models and those released to the public -> no public awareness what the fuck is going on
+
+
+
+Questions 
+
+* previously internal lab usage was a good indicator of where use at AI-pilled companies was headed; but will employers at normal comapnies really spend several 100K / year on token credits? 
+
+  * their output would have to justify their cost. currently they're being paid < 200K / year (largely)
+  * open models could do most of the work that's not highly complex (accounting and research have quite different intelligence requirements)
+  *
+
+
+
+
+
+Ib) Towards virtual department 
+
+* Knowledge work: chatbots -> agents (2026) -> HPMA ('highly persistent multi-agent systems, 2027); i..e humans will now manage a department (through a CoS): high level direction, trickiest judgements (currently we don't have right form factors)
+* Math -> Code -> Broader Knowledge work (~1 year gap btw each)
+
+
+
+Ic) Trillion $ of rev
+
+
+
+
+
+
+
+Definitions
+
+* Amdahl’s law: max possible speedup is limited by the part of the work that can't be automated
+* Compute mulipliers: algorithmic efficiency, physical compute, unhobbling (enabling models to use capabilities they already had, but weren't able to use: e.g. RLHF that enables models to effectively use test-time compute overhang)
