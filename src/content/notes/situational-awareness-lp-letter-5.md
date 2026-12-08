@@ -26,22 +26,16 @@ Trends
 * 6 agents hours / employer hour, 19 agent hours / research hour
 * RSI is acclerating algorithmic progress today, while frontier lab compute still grows around 3x (limited by chip desing, and building of power plants and data centers); pysical RSI removes that limit
 
-
-
 New predictions:
 
 * Claude will have fully automated half of R&D work by June 2027, and 95% of it by November 2027.
 * In a year, we should expect models to be as good at ML research as they are at math today, though experimental compute will still bind.
 * 2028+ models will start contributing to physical RSI: an acceleration in compute scaling (first signs: OAI designing it's first chip in record time, semiconductor manufacturing, datacenter design)
 
-
-
 Concerning
 
 * Anthropic originally committed to halting AI scaling if its models were able to compress two years of historical AI research progress (from 2018–2024) into a single year, but it got rid of this rule in early 2026.
 * The gap btw internally used models and those released to the public -> no public awareness what the fuck is going on
-
-
 
 Questions 
 
@@ -49,24 +43,32 @@ Questions
 
   * their output would have to justify their cost. currently they're being paid < 200K / year (largely)
   * open models could do most of the work that's not highly complex (accounting and research have quite different intelligence requirements)
-  *
-
-
 
 
 
 Ib) Towards virtual department 
 
-* Knowledge work: chatbots -> agents (2026) -> HPMA ('highly persistent multi-agent systems, 2027); i..e humans will now manage a department (through a CoS): high level direction, trickiest judgements (currently we don't have right form factors)
+* Knowledge work: chatbots -> agents (2026) -> HPMA ('highly persistent multi-agent systems', 2027); i..e humans will now manage a department (through a CoS): high level direction, trickiest judgements (currently we don't have right form factors)
 * Math -> Code -> Broader Knowledge work (~1 year gap btw each)
 
 
 
-Ic) Trillion $ of rev
+Ic) Trillion $ of revenue
+
+* 'the market' expects Anthropic to have ~120-200B of revenue run rate by end of 2027
+* previously revenue run rate and model capabilities seem to grow in unison
+* SALP predicts revenue run rate at 360B - 3.7T (depending on 'years' of progress in 2027)
+* to get 1T in rev, they believe it's more likely for few (50K) power users to use claude like Ant currently does internally (~20M / year / researcher) than 3% of all white collar work globally
+
+  * Fortune 500 spend < 1% of opex on AI, whereas Ant spends more on tokens than on wages (~54%, plus internal usage is 1/3 of all global claude usage); i can't think of many workflows that would justify a 20M / year expenditure other than researchers at Ant
+
+    * where is revenue or value created per employee above about $2M: pharma, hedgefunds, Nvidia hardware architevture, Apple Silicon, SpaceX, Anduril
 
 
 
+Id) Pacing
 
+*
 
 
 
