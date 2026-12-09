@@ -2,6 +2,10 @@ A running list of things on my mind.
 
 - - -
 
+08-12-2026
+
+* It makes absolutely no sense to not release models bc labs concerned whether they are aligned and safe, but then use them for to train new models. It's much higher risk to train a new model.
+
 07-12-2026
 
 * [On June 22nd 1941,](https://www.lesswrong.com/posts/Nm4ewbYovtjq69dvH/pacing-the-front) Germany invaded the Soviet Union, despite their secret 1939 pact to divide up Europe between themselves (the Molotov-Ribbentrop Pact). In the lead-up, the German ambassador, Schulenburg, had spent the last few months personally concerned about what seemed to be worryingly tense relations between Germany and the Soviets. Schulenberg went to Berlin to reassure Hitler that the Soviets seemed to be taking a very friendly and conciliatory posture toward Germany. He delivered Berlin's apparent reassurances to Moscow for issues like German surveillance planes entering Russian territory, or German troop movements toward the Russian border. He acted very much like he believed, and he probably did believe, that the reassurances were sincere.
@@ -11,8 +15,6 @@ A running list of things on my mind.
   Schulenberg wasn't in control. Instead of trusting reassurances, the more appropriate way to gauge Germany's intentions was watching their troops pull up on Russia South-Western border.
 
   This is much like Dario publishing essays about pacing the frontier.
-
-
 
 04-07-2026
 
