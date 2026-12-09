@@ -44,14 +44,10 @@ Questions
   * their output would have to justify their cost. currently they're being paid < 200K / year (largely)
   * open models could do most of the work that's not highly complex (accounting and research have quite different intelligence requirements)
 
-
-
 **Ib) Towards virtual department** 
 
 * Knowledge work: chatbots -> agents (2026) -> HPMA ('highly persistent multi-agent systems', 2027); i..e humans will now manage a department (through a CoS): high level direction, trickiest judgements (currently we don't have right form factors)
 * Math -> Code -> Broader Knowledge work (~1 year gap btw each)
-
-
 
 Ic) Trillion $ of revenue
 
@@ -64,15 +60,11 @@ Ic) Trillion $ of revenue
 
     * where is revenue or value created per employee above about $2M: pharma, hedgefunds, Nvidia hardware architevture, Apple Silicon, SpaceX, Anduril
 
-
-
 **Id) Pacing**
 
-*  SALP believes that serious regulation would likely be good for the AI trade, since the biggest, most outsized risk is a catastrophic accident that will consequently lead to a ban on all further AI progress, resulting from the labs proceeding unchecked. This would be dramatically worse than progressing at a moderated pace of progress with more attention to safety. 
+* SALP believes that serious regulation would likely be good for the AI trade, since the biggest, most outsized risk is a catastrophic accident that will consequently lead to a ban on all further AI progress, resulting from the labs proceeding unchecked. This would be dramatically worse than progressing at a moderated pace of progress with more attention to safety. 
 * Re datacenter moratorium: capitalism finds a way
 * While SALP believes that the cost of capital will rise, it doesn't believe that this will be a major hindrance to the AI infra buildout since the ROI is so high. 
-
-
 
 **Ie) The market is bearish on AI**
 
@@ -84,12 +76,10 @@ Ic) Trillion $ of revenue
 
      the ones with the weakest recent returns
   * the basket is rebalanced regularly, meaning that since the drawdown of the dot-com bust lasted 2 years, during parts of this period, the index ended up profiting from the crash for long stretches.
-*  Memory stocks like SK Hynix, Samsung, and Kioxia are trading at roughly 1x EOY27 price-to-book (~1.2,  whereas historical lows have been at 0.8 and historical highs have been at 2 to 4x)
-*  Data center companies are trading at the value of already signed contracts.  I.e., the market is paying nothing for power sites and chips that companies have secured but not contracted out yet. Plus, chips are assumed to be worthless after 6 years.
+* Memory stocks like SK Hynix, Samsung, and Kioxia are trading at roughly 1x EOY27 price-to-book (~1.2,  whereas historical lows have been at 0.8 and historical highs have been at 2 to 4x)
+* Data center companies are trading at the value of already signed contracts.  I.e., the market is paying nothing for power sites and chips that companies have secured but not contracted out yet. Plus, chips are assumed to be worthless after 6 years.
 * Software stocks are now again at a higher multiples than most AI companies. 
 * TSMC produces over 90% of AI compute chips, and over 90% of those chips are produced in Taiwan. 
-
-
 
 Part II: Investing in the SIngularity
 
@@ -99,14 +89,28 @@ IIa) Anthropic
 
   * Is it bc the best researchers care a lot about safety / alignment and Dario made it seem like he did too with all the propaganda he publishes?
 * Virtual Coworker: For OpenAI user growth for the consumer side of their business was so overrated. In some sense it was baggage that Anthropic didn't have, which allowed them to go full speed on Claude Code and Cowork.
-* Anthropic has 10x'd revenue in 2025 and 2026 respecitvely
-* Leopold believed that frontier labs were massively undervalued in 2024. Reasoing: effective compute is a result of physical compute and algorithmic progress. Nvidia commands a trillion  dollar valuation for a 1-year lead and perhaps a 35% better chip. Contrary, all AI labs combined (who are responsible for algorithmic progress of 3 to 4x per year, which is the equivalent of a 5-year better chip) were valued at 5 - 10x less than NVIDIA.
+* Anthropic has 10x'd revenue in 2025 and 2026 respectively
+* Leopold believed that frontier labs were massively undervalued in 2024. Reasoning: effective compute is a result of physical compute and algorithmic progress. Nvidia commands a trillion  dollar valuation for a 1-year lead and perhaps a 35% better chip. Contrary, all AI labs combined (who are responsible for algorithmic progress of 3 to 4x per year, which is the equivalent of a 5-year better chip) were valued at 5 - 10x less than NVIDIA.
 
   * The counterargument back then was that **open models could rapidly distill** the progress the frontier labs made, so their advantage wasn't durable, and open source would just provide their capabilities for a much lower price. 
   * Today many of the same arguments hold. 
   * Usage data: Menlo Ventures' November report found that open-source models account for 4% of enterprise API spend despite 19% of usage. Over the past year, frontier labs' share of deployment spend grew from 50% to 69%, while open-source's share of usage also rose, from 11% to 19%.  this seems to indicate that customers are willing to pay the higher cost because they care about the value of the work that is completed rather than the cost of the tokens. 
   * It's also true that as **open models** get better and better, they **should become good enough to do most work.** Why should customers remain willing to pay such high prices for tokens when they could **get an acceptable work outcome from an open-source model**? 
   * Given the rate of progress at frontier labs, it seems possible that **the gap btw open source and frontier will further increase** (esp since labs don't make their best models accesible to the public anymore). That means revenue will depend not only on progress, but on how fast labs release their models. 
+* "The model itself is the application layer. The overwhelming trend in deep learning is the general big models eating any specialized model or application. . . We believe the core AI product will be the drop-in remote worker. This doesn’t require particular integrations or UI that an especially good wrapper can provide and capture value."
+* Anthropic margins in Nov 2026: 85% gross margins on inference, and 43% margins inclusive of training compute (it was negative in 2025; salaries, data licensing not included in training compute cost).
+* Profit vs other most valuable companies: 
+
+  * Amazon generates the most profit today. At today's 86% gross margin, Anthropic would pass Amazon at roughly $500 billion of run-rate revenue. 
+  * Anthropic today pays about $14 billion a year per gigawatt of compute and earns about $24 billion on it (spend: $3.4B on inference compute, $10.6B on training & research compute). If that cost stays flat and revenue per gigawatt keeps rising at the pace of the last two quarters through the end of 2027, Anthropic would pass NVIDIA's and Samsung's $300 billion in operating profit with 9 GW, which its compute commitments will deliver by late 2027.
+
+    * Cost / Gigawatt will likely rise and revenue / gigawatt might not be rising at the same pace as last 2 quarters.
+
+
+
+
+
+
 
 
 
@@ -130,3 +134,5 @@ Definitions
 
 * Amdahl’s law: max possible speedup is limited by the part of the work that can't be automated
 * Compute mulipliers: algorithmic efficiency, physical compute, unhobbling (enabling models to use capabilities they already had, but weren't able to use: e.g. RLHF that enables models to effectively use test-time compute overhang)
+* More's observation: transistors per chip double about every two years -> for decades, this also made each transistor cheaper, but that cost decline largely stalled around 2012, bc each new manufacturing generation became so complex that wafer costs rose about as fast as density
+* For silicon there is a limit to how small you can make a (silicon) transistor -> to make better chips, researchers look at different materials (specifically ones that are less thick, so they can pack more transistors (made of less atoms) on the same chip)
