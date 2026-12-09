@@ -76,7 +76,11 @@ Ie) The market is bearish on AI
 
      the ones with the weakest recent returns
   * the basket is rebalanced regularly, meaning that since the drawdown of the dot-com bust lasted 2 years, during parts of this period, the index ended up profiting from the crash for long stretches.
-*  
+*  Memory stocks like SK Hynix, Samsung, and Kioxia are trading at roughly 1x EOY27 price-to-book (~1.2,  whereas historical lows have been at 0.8 and historical highs have been at 2 to 4x)
+*  Data center companies are trading at the value of already signed contracts.  I.e., the market is paying nothing for power sites and chips that companies have secured but not contracted out yet. Plus, chips are assumed to be worthless after 6 years.
+* Software stocks are now again at a higher multiples than most AI companies. 
+* TSMC produces over 90% of AI compute chips, and over 90% of those chips are produced in Taiwan. 
+*
 
 Definitions
 
