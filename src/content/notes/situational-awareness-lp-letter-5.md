@@ -44,14 +44,10 @@ Questions
   * their output would have to justify their cost. currently they're being paid < 200K / year (largely)
   * open models could do most of the work that's not highly complex (accounting and research have quite different intelligence requirements)
 
-
-
 Ib) Towards virtual department 
 
 * Knowledge work: chatbots -> agents (2026) -> HPMA ('highly persistent multi-agent systems', 2027); i..e humans will now manage a department (through a CoS): high level direction, trickiest judgements (currently we don't have right form factors)
 * Math -> Code -> Broader Knowledge work (~1 year gap btw each)
-
-
 
 Ic) Trillion $ of revenue
 
@@ -64,13 +60,23 @@ Ic) Trillion $ of revenue
 
     * where is revenue or value created per employee above about $2M: pharma, hedgefunds, Nvidia hardware architevture, Apple Silicon, SpaceX, Anduril
 
-
-
 Id) Pacing
 
-*
+*  SALP believes that serious regulation would likely be good for the AI trade, since the biggest, most outsized risk is a catastrophic accident that will consequently lead to a ban on all further AI progress, resulting from the labs proceeding unchecked. This would be dramatically worse than progressing at a moderated pace of progress with more attention to safety. 
+* Re datacenter moratorium: capitalism finds a way
+* While SALP believes that the cost of capital will rise, it doesn't believe that this will be a major hindrance to the AI infra buildout since the ROI is so high. 
 
+Ie) The market is bearish on AI
 
+* "Tech momentum has seen a much larger drawdown than it did in the dot-com bust." I found this sentence confusing  since tech stocks went down by almost 80% in 2 years during the dot-com bust.
+* Morgan Stanley's TMT momentum basket:
+
+  * **Long:** the tech, media and telecom stocks with the strongest recent returns
+  * **Short:**
+
+     the ones with the weakest recent returns
+  * the basket is rebalanced regularly, meaning that since the drawdown of the dot-com bust lasted 2 years, during parts of this period, the index ended up profiting from the crash for long stretches.
+*  
 
 Definitions
 
