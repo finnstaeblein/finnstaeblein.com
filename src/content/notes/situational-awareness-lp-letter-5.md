@@ -7,7 +7,7 @@ draft: false
 ---
 I) The Gap: The Markets vs the Labs
 
-Ia. The foothills of RSI
+**Ia. The foothills of RSI**
 
 * AI progress is now running at 1.5 - 2x it's old pace and we'll see three years of progress in 2027 (on a 2023-26 scale), confidence interval: 1.8 - 6 years
 
@@ -24,7 +24,7 @@ Trends
 * In Sep 15% of total compute was dedicated to internal servings of Claude models.
 * Code shipped by lab researchers: flat for years, to 8x in the early summer to >45x now
 * 6 agents hours / employer hour, 19 agent hours / research hour
-* RSI is acclerating algorithmic progress today, while frontier lab compute still grows around 3x (limited by chip desing, and building of power plants and data centers); pysical RSI removes that limit
+* RSI is accelerating algorithmic progress today, while frontier lab compute still grows around 3x (limited by chip design, and building of power plants and data centers); pysical RSI removes that limit
 
 New predictions:
 
@@ -39,15 +39,19 @@ Concerning
 
 Questions 
 
-* previously internal lab usage was a good indicator of where use at AI-pilled companies was headed; but will employers at normal comapnies really spend several 100K / year on token credits? 
+* previously internal lab usage was a good indicator of where use at AI-pilled companies was headed; but will employers at normal companies really spend several 100K / year on token credits? 
 
   * their output would have to justify their cost. currently they're being paid < 200K / year (largely)
   * open models could do most of the work that's not highly complex (accounting and research have quite different intelligence requirements)
 
-Ib) Towards virtual department 
+
+
+**Ib) Towards virtual department** 
 
 * Knowledge work: chatbots -> agents (2026) -> HPMA ('highly persistent multi-agent systems', 2027); i..e humans will now manage a department (through a CoS): high level direction, trickiest judgements (currently we don't have right form factors)
 * Math -> Code -> Broader Knowledge work (~1 year gap btw each)
+
+
 
 Ic) Trillion $ of revenue
 
@@ -60,13 +64,17 @@ Ic) Trillion $ of revenue
 
     * where is revenue or value created per employee above about $2M: pharma, hedgefunds, Nvidia hardware architevture, Apple Silicon, SpaceX, Anduril
 
-Id) Pacing
+
+
+**Id) Pacing**
 
 *  SALP believes that serious regulation would likely be good for the AI trade, since the biggest, most outsized risk is a catastrophic accident that will consequently lead to a ban on all further AI progress, resulting from the labs proceeding unchecked. This would be dramatically worse than progressing at a moderated pace of progress with more attention to safety. 
 * Re datacenter moratorium: capitalism finds a way
 * While SALP believes that the cost of capital will rise, it doesn't believe that this will be a major hindrance to the AI infra buildout since the ROI is so high. 
 
-Ie) The market is bearish on AI
+
+
+**Ie) The market is bearish on AI**
 
 * "Tech momentum has seen a much larger drawdown than it did in the dot-com bust." I found this sentence confusing  since tech stocks went down by almost 80% in 2 years during the dot-com bust.
 * Morgan Stanley's TMT momentum basket:
@@ -80,7 +88,43 @@ Ie) The market is bearish on AI
 *  Data center companies are trading at the value of already signed contracts.  I.e., the market is paying nothing for power sites and chips that companies have secured but not contracted out yet. Plus, chips are assumed to be worthless after 6 years.
 * Software stocks are now again at a higher multiples than most AI companies. 
 * TSMC produces over 90% of AI compute chips, and over 90% of those chips are produced in Taiwan. 
-*
+
+
+
+Part II: Investing in the SIngularity
+
+IIa) Anthropic
+
+* Talent: Why has Anthropic been so much better at recruiting top talent? 
+
+  * Is it bc the best researchers care a lot about safety / alignment and Dario made it seem like he did too with all the propaganda he publishes?
+* Virtual Coworker: For OpenAI user growth for the consumer side of their business was so overrated. In some sense it was baggage that Anthropic didn't have, which allowed them to go full speed on Claude Code and Cowork.
+* Anthropic has 10x'd revenue in 2025 and 2026 respecitvely
+* Leopold believed that frontier labs were massively undervalued in 2024. Reasoing: effective compute is a result of physical compute and algorithmic progress. Nvidia commands a trillion  dollar valuation for a 1-year lead and perhaps a 35% better chip. Contrary, all AI labs combined (who are responsible for algorithmic progress of 3 to 4x per year, which is the equivalent of a 5-year better chip) were valued at 5 - 10x less than NVIDIA.
+
+  * The counterargument back then was that **open models could rapidly distill** the progress the frontier labs made, so their advantage wasn't durable, and open source would just provide their capabilities for a much lower price. 
+  * Today many of the same arguments hold. 
+  * Usage data: Menlo Ventures' November report found that open-source models account for 4% of enterprise API spend despite 19% of usage. Over the past year, frontier labs' share of deployment spend grew from 50% to 69%, while open-source's share of usage also rose, from 11% to 19%.  this seems to indicate that customers are willing to pay the higher cost because they care about the value of the work that is completed rather than the cost of the tokens. 
+  * It's also true that as **open models** get better and better, they **should become good enough to do most work.** Why should customers remain willing to pay such high prices for tokens when they could **get an acceptable work outcome from an open-source model**? 
+  * Given the rate of progress at frontier labs, it seems possible that **the gap btw open source and frontier will further increase** (esp since labs don't make their best models accesible to the public anymore). That means revenue will depend not only on progress, but on how fast labs release their models. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Definitions
 
