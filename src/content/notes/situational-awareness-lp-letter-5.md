@@ -81,9 +81,9 @@ Ic) Trillion $ of revenue
 * Software stocks are now again at a higher multiples than most AI companies. 
 * TSMC produces over 90% of AI compute chips, and over 90% of those chips are produced in Taiwan. 
 
-Part II: Investing in the SIngularity
+**Part II: Investing in the Singularity**
 
-IIa) Anthropic
+**IIa) Anthropic**
 
 * Talent: Why has Anthropic been so much better at recruiting top talent? 
 
@@ -104,27 +104,43 @@ IIa) Anthropic
   * Amazon generates the most profit today. At today's 86% gross margin, Anthropic would pass Amazon at roughly $500 billion of run-rate revenue. 
   * Anthropic today pays about $14 billion a year per gigawatt of compute and earns about $24 billion on it (spend: $3.4B on inference compute, $10.6B on training & research compute). If that cost stays flat and revenue per gigawatt keeps rising at the pace of the last two quarters through the end of 2027, Anthropic would pass NVIDIA's and Samsung's $300 billion in operating profit with 9 GW, which its compute commitments will deliver by late 2027.
 
-    * Cost / Gigawatt will likely rise and revenue / gigawatt might not be rising at the same pace as last 2 quarters.
+    * Cost / Gigawatt will likely rise bc Anthropic will choose to buy more short-term compute at higher  prices
+* Analogy to semiconductors:  by number, most chips produced in the world are lagging-edge chips made by commoditized players. However, TSMC still is a +1.7T company, i.e. there's massive value in leading-edge chips, so it will be with model companies.
+* Commoditization:
+
+  * The leading lab can get far more model capability out of the same amount of compute ->  labs look more like jet engine producers than airlines.
+  * The majority of lab ARR is from the abilities that their models provide over the rest of the field (6-12 month progress enables new TAM).  this means that any set of capabilities will get commoditized, but because labs are expanding their capabilities, the TAM is rapidly expanding. 
+  * SALP believes that we are far from better models stopping to be useful, since the AI TAM will increase from a few hundred billion to fully automating a $100 trillion-plus economy in the next few years. 
+* Compute commitments:  for hard compute commitments, revenue barely has to grow since hard commitments are only around $117 B / year from 2028-30; from Sep 26-17: 71B (less than rev run-rate in Nov)
+* Valuation: trading at 9.3x sell-side estimates of 2027 revenue (Cloudflare trades at 29x for 34% growth and Palantir trades at 31x for 63% growth; whereas Ant grew ~1200% year-on-year throughvthe first three quarters of 2026)
 
 
 
+**IIb. SK Hynix**
+
+* End of 2024 SA predicted that demand for RAM would increase rapidly bc of (1) RL becoming a large fraction of training compute (RL being an inference like workload, i.e. being memory, not compute constrained); (2) RL would enable long horizon agents thus massively increasing inference demand
+* Share of pre-training compute dropped from 67% (Q1 24) to 7% (Q4 26); whereas post-training / RL compute share rose from 4% to 55%, and inference from 29% to 38%
 
 
 
+IIc. Spot compute 
+
+* Revenue per kWh is starting to grow from $2. SA predicts that this could continue to go up until $1000 / kWh (like the wages for the smartest humans) ->  growing margins for the labs, especially on the computer that's already secured + more spot compute (labs willing to pay much more for compute than $1 / kWh)
+
+  * the divergence in the market pricing in that spot compute will go down and SA predicting it will go up, is that SA assumes RSI will lead to way larger TAM
+* In the public markets there's little exposure to spot compute (SpaceX gets diluted to it's other activities; others: Nebius, SHAZ
 
 
 
+IIe. Investing in ASI rather than AGI
 
+* The first companies to be disrupted: IT-outsourcing, software, application layer, cybersecurity
+* "Software and cybersecurity companies are at multiples requiring many years of sales at the brink of complete automation"
+* The S&P traded mostly btw 1-2x book value of US equities btw 1930-80. Today ~5.5x, due to shift from companies holding physical assets (railroads, steel mills, oil companies) to those holding brands, IP, and and human capital (software, semi, pharma, brands)
 
-
-
-
-
-
-
-
-
-
+  * SA believes that AI will render these 'digital assets' worthless
+* SA believes that TSMC can only justify / exceed its valuation if it raises prices (short term profit matters more since long-term customer relatiopnships will be disrupted either way) 
+*
 
 
 
@@ -136,3 +152,11 @@ Definitions
 * Compute mulipliers: algorithmic efficiency, physical compute, unhobbling (enabling models to use capabilities they already had, but weren't able to use: e.g. RLHF that enables models to effectively use test-time compute overhang)
 * More's observation: transistors per chip double about every two years -> for decades, this also made each transistor cheaper, but that cost decline largely stalled around 2012, bc each new manufacturing generation became so complex that wafer costs rose about as fast as density
 * For silicon there is a limit to how small you can make a (silicon) transistor -> to make better chips, researchers look at different materials (specifically ones that are less thick, so they can pack more transistors (made of less atoms) on the same chip)
+* HBM: specialized, 3D-stacked form of DRAM built for massive data throughput and energy efficiency 
+
+  * Traditional DRAM (like DDR) sits flat on a circuit board and much cheaper
+* NAND: non-volatile memory that keeps your data saved even when the power is turned off
+
+  * HBF: stacked NAND flash
+  * NAND is useful for resuming paused agentic sessions (since you can just park the KV cache in NAND without having to re-compute it)
+  * g
