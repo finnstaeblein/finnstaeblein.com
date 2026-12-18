@@ -16,4 +16,4 @@ The direction of their change differs: Yeong-Hye's moves toward a plant because 
 
 There's really only one moment of beauty in both books. For Gregor, it comes when his sister plays the violin, drawing him out of his room and reminding him of his innately human appreciation for beauty. For Yeong-Hye, it is the flowers that her brother-in-law paints on her in an attempt to have sex with her. The flowers transform the sexual act into one of two flowers touching, quieting her violent thoughts and transfiguring her toward the tree she wants to become. She doesn't want to wash them off. 
 
-Both moments occur when the characters get closer to what they want to be. Beauty only appears in the escape. The human world they exist in lacks beauty. Hence, the book does to.
+Both moments occur when the characters get closer to what they want to be. Beauty only appears in the escape. The human world they exist in lacks beauty. Hence, the book does to
