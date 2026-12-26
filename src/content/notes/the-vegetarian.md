@@ -4,7 +4,7 @@ category: book
 quality: 4
 creator: Han Kang
 date: 2026-12-16
-draft: true
+draft: false
 ---
 Han Kang won the Nobel Price in Literature in 2024 "for her intense poetic prose that confronts historical traumas and exposes the fragility of human life". 
 
