@@ -4,7 +4,7 @@ import Divider from '../../components/Divider.astro';
 import { getCollection, render } from 'astro:content';
 
 export async function getStaticPaths() {
-  const notes = await getCollection('notes', ({ data }) => !data.draft);
+  const notes = await getCollection('notes', ({ data }) => !data.draft && data.category !== 'movie');
   return notes.map(note => ({
     params: { id: note.id },
     props: { note },

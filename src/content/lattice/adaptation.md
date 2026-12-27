@@ -1,16 +1,16 @@
 ---
-title: Adaptation
+title: "Adaptation"
 theme: bio
-summary: Traits shaped by the environment to improve survival through the end of
-  reproductive age.
-related:
-  - evolution by natural selection
-  - selective pressure
-  - extinction
+summary: "Traits shaped over generations to fit an organism's environment — but only up to reproductive age."
+tags: [evolution, environment, aging]
+related: [evolution-by-natural-selection, selective-pressure, extinction]
 date: 2026-10-21
 ---
-Adaption is the process by which, over many generations, traits gets shaped to adapt to the environment an organism lives in. Selective pressure only acts on traits up until the end of the reproductive age of an organism (bc what happens to an organism after it can reproduce, has no influence on how much offspring it can produce / how excessively it can pass on it's genes).
 
-Since adaptation is always to a specific environment, a trait that was advantageous can turn into a liability when conditions change. The same specialization that made an organism (or a company) dominant in one environemnt can be what leads to it's demise when the niche shifts.
+Adaptation is the process by which, over many generations, traits get shaped to fit the environment an organism lives in — selective pressure favoring whatever improves survival and reproduction. It is always adaptation *to* something specific; it is never fitness in the abstract.
 
-Why it matters: durable advantage comes less from being well-adapted today than from being able to re-adapt faster than conditions change.
+Selection also has a hard horizon: it only acts on traits up to roughly the end of an organism's reproductive age. What happens to a body after it can no longer reproduce has no bearing on how much offspring it leaves — so nothing weeds out traits that only cause trouble late in life. This "selection shadow" is much of why organisms senesce and break down after their reproductive peak: the pressure that shaped them simply stops paying attention.
+
+And because adaptation is always to a *specific* environment, a trait that was advantageous can turn into a liability when conditions change. The same specialization that made an organism — or a company like Kodak — dominant in one niche is often what sinks it when the niche shifts. Adaptation optimizes for the environment of the recent past, not the one that's arriving.
+
+**Why it matters:** ask what environment a strength was built for, and whether that environment still exists. Durable advantage comes less from being well-adapted today than from being able to re-adapt faster than conditions change.

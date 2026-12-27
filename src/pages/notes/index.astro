@@ -3,15 +3,15 @@ import PageLayout from '../../layouts/PageLayout.astro';
 import NoteCard from '../../components/NoteCard.astro';
 import { getCollection } from 'astro:content';
 
-const allNotes = await getCollection('notes', ({ data }) => !data.draft);
+const allNotes = await getCollection('notes', ({ data }) => !data.draft && data.category !== 'movie');
 const notes = allNotes.sort((a, b) =>
   (b.data.quality ?? 0) - (a.data.quality ?? 0)
 );
 
-const categories = ['book', 'movie', 'article', 'video', 'paper'] as const;
+const categories = ['book', 'article', 'video', 'paper'] as const;
 ---
 
-<PageLayout title="Index — Finn Stäblein" description="Notes on books, movies, and articles.">
+<PageLayout title="Index — Finn Stäblein" description="Notes on books, articles, and more.">
   <div class="index-page">
     <div class="index-header">
       <h1>Index</h1>
