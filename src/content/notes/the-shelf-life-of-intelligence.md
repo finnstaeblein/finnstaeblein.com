@@ -2,7 +2,6 @@
 title: The Shelf Life of Intelligence
 category: article
 quality: 5
-significance: 6
 creator: Jigar Doshi
 date: 2026-04-13
 tags:

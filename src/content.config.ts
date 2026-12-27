@@ -7,7 +7,6 @@ const notes = defineCollection({
     title: z.string(),
     category: z.enum(['book', 'movie', 'article', 'video', 'paper']),
     quality: z.number().min(1).max(10).optional(),
-    significance: z.number().min(1).max(10).optional(),
     creator: z.string(),
     date: z.coerce.date(),
     tags: z.array(z.string()).default([]),

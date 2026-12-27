@@ -2,7 +2,6 @@
 title: "Cognitive Hygiene: Why You Need to Make Thinking Hard Again"
 category: video
 quality: 8
-significance: 9
 creator: JA Westenberg
 date: 2026-03-22
 tags:

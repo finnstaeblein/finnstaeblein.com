@@ -5,11 +5,10 @@ interface Props {
   title: string;
   category: string;
   quality?: number;
-  significance?: number;
   creator: string;
 }
 
-const { id, index, title, category, quality, significance, creator } = Astro.props;
+const { id, index, title, category, quality, creator } = Astro.props;
 const indexStr = String(index).padStart(3, '0');
 ---
 
@@ -25,13 +24,12 @@ const indexStr = String(index).padStart(3, '0');
   <span class="col-creator">{creator}</span>
   <span class="col-type mono">{category}</span>
   <span class="col-score mono">{quality != null ? quality : '—'}</span>
-  <span class="col-score mono">{significance != null ? significance : '—'}</span>
 </a>
 
 <style>
   .note-row {
     display: grid;
-    grid-template-columns: 48px 1fr 1fr 80px 40px 40px;
+    grid-template-columns: 48px 1fr 1fr 80px 40px;
     gap: var(--space-4);
     align-items: baseline;
     padding: var(--space-2) 0;
@@ -89,7 +87,7 @@ const indexStr = String(index).padStart(3, '0');
 
   @media (max-width: 640px) {
     .note-row {
-      grid-template-columns: 36px 1fr 48px 28px 28px;
+      grid-template-columns: 36px 1fr 48px 28px;
     }
     .col-creator {
       display: none;

@@ -45,12 +45,6 @@ const dateStr = note.data.date.toLocaleDateString('en-US', {
             <span>{note.data.quality}/10</span>
           </div>
         )}
-        {note.data.significance != null && (
-          <div class="meta-row">
-            <span class="meta-label mono">Significance</span>
-            <span>{note.data.significance}/10</span>
-          </div>
-        )}
         {note.data.tags.length > 0 && (
           <div class="meta-row">
             <span class="meta-label mono">Tags</span>

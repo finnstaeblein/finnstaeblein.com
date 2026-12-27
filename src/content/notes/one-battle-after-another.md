@@ -2,7 +2,6 @@
 title: One Battle After Another
 category: movie
 quality: 8
-significance: 2
 creator: Nick Cassavetes
 date: 2025-03-01
 tags:
