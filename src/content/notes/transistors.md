@@ -1,7 +1,7 @@
 ---
 title: Transistors
 category: article
-creator: several sources (amongst others, Ash, my patient Material Science PhD baddie)
+creator: several sources
 date: 2026-12-09
 draft: false
 ---
