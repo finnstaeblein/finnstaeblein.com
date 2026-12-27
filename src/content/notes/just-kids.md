@@ -1,7 +1,7 @@
 ---
 title: Just Kids
 category: book
-quality: 7
+quality: 8
 creator: Patti Smith
 date: 2024-06-01
 tags:
