@@ -9,4 +9,4 @@ tags:
   - drama
   - satire
 ---
-This was such an original idea at the time.
+This was such an original idea in 1998.
