@@ -8,4 +8,4 @@ tags:
   - drama
   - romance
 ---
-felt pretty basic and boring. the averageness and aimlessness of the protagonists made me uneasy.
+The averageness and aimlessness of the protagonists made me uneasy. Both in life and in love.
