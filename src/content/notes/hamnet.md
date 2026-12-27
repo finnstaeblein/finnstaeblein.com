@@ -1,7 +1,7 @@
 ---
 title: Hamnet
 category: book
-quality: 8
+quality: 7
 creator: Maggie O'Farrell
 date: 2026-11-29
 draft: false
