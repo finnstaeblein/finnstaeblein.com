@@ -17,6 +17,7 @@ State
 * In Sep 15% of total compute was dedicated to internal servings of Claude
 * RSI is accelerating algorithmic progress from 2x to 3-12x, while frontier lab compute still grows around 3x
 * Anthropic has 10x'd revenue in 2025 and 2026 respectively
+* Since 2023, revenue and model capability have moved together. Investors now expect ANT and OAI I to reach only $200-300B in combined revenue by the end of 2027. This implies just 0.3-0.6 of a normal year's progress (i.e. by expecting slower revenue growth, they're betting on slower capability growth). If you believe models will keep improving at their normal pace or faster (SALP expects about three years' worth in 2027), and that revenue will keep following, the conclusion is that ANT is undervalued.
 
 Concern
 
@@ -35,6 +36,8 @@ Predictions
 * Demand for memory will keep growing because RL and long-running agents are limited by memory rather than compute, which benefits companies like SK Hynix.
 * Data center companies are undervalued, because the market assigns nothing to the power sites and chips they've secured but not yet contracted out.
 * AI will make "digital assets" such as brands, IP and human capital worthless, with IT outsourcing, software, the application layer and cybersecurity disrupted first.
+
+  * About 400 S&P 500 companies end up worth little, and more than $500T of wealth is destroyed
 
 
 
