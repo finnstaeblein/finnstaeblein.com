@@ -5,6 +5,41 @@ creator: Leopold
 date: 2026-12-02
 draft: false
 ---
+
+
+
+
+Point I want to come back to:
+
+State
+
+* AI capex is now on the scale of the US defense budget 
+* In Sep 15% of total compute was dedicated to internal servings of Claude
+* RSI is accelerating algorithmic progress from 2x to 3-12x, while frontier lab compute still grows around 3x
+* Anthropic has 10x'd revenue in 2025 and 2026 respectively
+
+Concern
+
+* Anthropic originally committed to halting AI scaling if its models were able to compress two years of historical AI research progress (from 2018–2024) into a single year, but it got rid of this rule in early 2026.
+
+Predictions
+
+* * Any given capability gets commoditized, but labs keep adding new ones that expand the market, so most of the value stays at the leading edge. Hence, labs keep their pricing power over open models. 
+* The model itself is the application layer: the core AI product will be a drop-in remote worker, which leaves little value for wrappers to capture.
+* Anthropic will reach a revenue run rate of about $1T by the end of 2027 (range: $360B-3.7T), while the market expects $120-200B.
+
+  * That $1T is more likely to come from about 50K power users spending $20M a year each than from 3% of all white-collar work.
+* Claude would automate 95% of R&D work by November 2027.
+* Spot compute prices will rise, potentially from about $2 to as much as $1,000 per kWh, while the market expects them to fall. That would expand margins for labs that have already secured compute.
+* Nvidia will loos its moat: its engineering talent, chip IP and CUDA all erode. 
+* Demand for memory will keep growing because RL and long-running agents are limited by memory rather than compute, which benefits companies like SK Hynix.
+* Data center companies are undervalued, because the market assigns nothing to the power sites and chips they've secured but not yet contracted out.
+* AI will make "digital assets" such as brands, IP and human capital worthless, with IT outsourcing, software, the application layer and cybersecurity disrupted first.
+
+
+
+Notes:
+
 **I) The Gap: The Markets vs the Labs**
 
 **Ia. The foothills of RSI**
