@@ -1,13 +1,12 @@
 ---
 title: "Cognitive Hygiene: Why You Need to Make Thinking Hard Again"
 category: video
-quality: 8
+quality: ""
 creator: JA Westenberg
 date: 2026-03-22
-tags:
-  - thinking
-  - philosophy
-summary: discovered going through Mason Wang's website.
+tags: []
+summary: ""
+url: https://www.youtube.com/watch?v=rHPOyS6mjwI
 ---
 reminded me of "Politics and the English Language" by George Orwell. Both Westenberg and Orwell argue that bad thinking leads to the deterioration of the individual and society. However, they focus on different origins of bad thinking: Orwell criticizes our bad use of the (English) language. In particular how our use of empty and predefined phrases hides our lack of understanding - both to others, but also to ourselves, leading to stale and lazy thinking, which, in turn, further impedes on our use of language.
 
